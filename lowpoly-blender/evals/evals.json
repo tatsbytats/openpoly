@@ -1,0 +1,35 @@
+{
+  "skill_name": "lowpoly-blender",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "make me a lowpoly farmer in blender using the male base body thats open, straw hat, blue overalls over a red checkered shirt, brown boots. needs to work in unity",
+      "expected_output": "A rigged farmer built on a copy of the male base, with renders, own .blend file, audit clean, user's scene untouched",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "use the base body in my blender file and make the long haired guy with the beard from this picture, with the ammo pouches. the rest of the group i'll do later",
+      "expected_output": "The bearded fighter only, with beard, hair mass, pouches and layered clothes recognisable against the reference",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "the knees on my officer have a weird dark band and the trousers look like pipes, can you fix that",
+      "expected_output": "Existing officer script edited and re-run; folds at knee and hip, no band, everything else unchanged",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "can you model a lowpoly flare gun in blender, orange body with a black grip, the barrel should tip open so i can animate reloading",
+      "expected_output": "Flare gun under about 1,000 triangles, visible single bevels, 3-5 flat colours, origin in the grip, barrel and trigger as separate objects with hinge pivots, own .blend",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "i need a lowpoly delivery van for my unity game, white with a blue stripe, wheels have to be separate so i can spin them",
+      "expected_output": "Van of roughly 2,500-4,500 triangles with hollow dark arches, dished wheels as separate objects pivoting at their axles, tapered cabin, origin on the ground, own .blend",
+      "files": []
+    }
+  ]
+}
